@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AutoKinshasa — Vente de véhicules en RDC</title>
+  <meta name="description" content="Achetez votre véhicule d'occasion en toute confiance à Kinshasa. Documents vérifiés, carte rose disponible.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <img src="images/logo.png" alt="AutoKinshasa" onerror="this.style.display='none'">
+        <span>AutoKinshasa</span>
+      </a>
+
+      <nav class="nav">
+        <a href="index.html" class="active">Accueil</a>
+        <a href="index.html#vehicules">Véhicules</a>
+        <a href="contact.html">Contact</a>
+        <a href="apropos.html">À propos</a>
+      </nav>
+
+      <div class="header-contact">
+        <a href="tel:+243821829285" class="btn btn-outline">📞 Appeler</a>
+        <a href="https://wa.me/243989196316" class="btn btn-wa" target="_blank">💬 WhatsApp</a>
+      </div>
+    </div>
+  </header>
+
+  
+  <section class="hero">
+    <div class="container hero-inner">
+      <h1>Achetez votre véhicule en toute confiance</h1>
+      <p>Voitures d'occasion vérifiées, documents en règle, carte rose disponible. Kinshasa & environs.</p>
+      <a href="#vehicules" class="btn btn-primary btn-lg">Voir les véhicules</a>
+    </div>
+  </section>
+
+  
+  <section class="filters">
+    <div class="container">
+      <form class="filter-form" action="#vehicules" method="get">
+        <select name="marque">
+          <option value="">Toutes les marques</option>
+          <option>Toyota</option>
+          <option>Mercedes</option>
+          <option>Hyundai</option>
+          <option>Nissan</option>
+          <option>Ford</option>
+        </select>
+
+        <select name="carrosserie">
+          <option value="">Tous types</option>
+          <option>Berline</option>
+          <option>SUV</option>
+          <option>Pick-up</option>
+          <option>Utilitaire</option>
+        </select>
+
+        <select name="prix">
+          <option value="">Tous les prix</option>
+          <option>Moins de 5 000 $</option>
+          <option>5 000 – 10 000 $</option>
+          <option>10 000 – 20 000 $</option>
+          <option>Plus de 20 000 $</option>
+        </select>
+
+        <button type="submit" class="btn btn-primary">Rechercher</button>
+      </form>
+    </div>
+  </section>
+
+
+  <section id="vehicules" class="vehicules">
+    <div class="container">
+      <h2 class="section-title">Nos véhicules disponibles</h2>
+
+      <div class="grid">
+
+        
+        <article class="card">
+          <div class="card-img">
+            <img src="images/mercedes benz c 200.jpeg" alt="">
+            <span class="badge badge-verified">✔ Documents vérifiés</span>
+          </div>
+          <div class="card-body">
+            <h3>Toyota RAV4 2019</h3>
+            <ul class="card-specs">
+              <li>65 000 km</li>
+              <li>Essence</li>
+              <li>Automatique</li>
+            </ul>
+            <p class="card-price">12 500 $ <small>négociable</small></p>
+            <a href="vehicule.html" class="btn btn-primary btn-block">Voir détails</a>
+          </div>
+        </article>
+
+        
+        <article class="card">
+          <div class="card-img">
+            <img src="images/toyota corolla 2021.jpeg" alt="">             
+            <span class="badge badge-verified">✔ Documents vérifiés</span>
+          </div>
+          <div class="card-body">
+            <h3>Mercedes C200 2018</h3>
+            <ul class="card-specs">
+              <li>48 000 km</li>
+              <li>Essence</li>
+              <li>Automatique</li>
+            </ul>
+            <p class="card-price">18 000 $ <small>négociable</small></p>
+            <a href="vehicule.html" class="btn btn-primary btn-block">Voir détails</a>
+          </div>
+        </article>
+
+        
+        <article class="card">
+          <div class="card-img">
+            <img src="images/hyundai tucson 2020.jpeg" alt="">
+            <span class="badge badge-verified">✔ Documents vérifiés</span>
+          </div>
+          <div class="card-body">
+            <h3>Hyundai Tucson 2020</h3>
+            <ul class="card-specs">
+              <li>32 000 km</li>
+              <li>Diesel</li>
+              <li>Automatique</li>
+            </ul>
+            <p class="card-price">15 500 $ <small>négociable</small></p>
+            <a href="vehicule.html" class="btn btn-primary btn-block">Voir détails</a>
+          </div>
+        </article>
+
+        <!-- CARTE 4 -->
+        <article class="card">
+          <div class="card-img">
+            <img src="images/nissan X-trail.jpeg" alt="">
+            <span class="badge badge-verified">✔ Documents vérifiés</span>
+          </div>
+          <div class="card-body">
+            <h3>Nissan X-Trail 2017</h3>
+            <ul class="card-specs">
+              <li>80 000 km</li>
+              <li>Essence</li>
+              <li>Manuelle</li>
+            </ul>
+            <p class="card-price">9 800 $ <small>négociable</small></p>
+            <a href="vehicule.html" class="btn btn-primary btn-block">Voir détails</a>
+          </div>
+        </article>
+
+        
+        <article class="card">
+          <div class="card-img">
+            <img src="images/ford ranger 2017.jpeg" alt="ford ranger">
+            <span class="badge badge-verified">✔ Documents vérifiés</span>
+          </div>
+          <div class="card-body">
+            <h3>Ford Ranger 2019</h3>
+            <ul class="card-specs">
+              <li>70 000 km</li>
+              <li>Diesel</li>
+              <li>Manuelle</li>
+            </ul>
+            <p class="card-price">14 000 $ <small>négociable</small></p>
+            <a href="vehicule.html" class="btn btn-primary btn-block">Voir détails</a>
+          </div>
+        </article>
+
+        <!-- CARTE 6 -->
+        <article class="card">
+          <div class="card-img">
+            <img src="images/WhatsApp Image 2026-11-24 at 16.41.50.jpeg" alt="">
+            <span class="badge badge-verified">✔ Documents vérifiés</span>
+          </div>
+          <div class="card-body">
+            <h3>Toyota Corolla 2021</h3>
+            <ul class="card-specs">
+              <li>25 000 km</li>
+              <li>Essence</li>
+              <li>Automatique</li>
+            </ul>
+            <p class="card-price">16 500 $ <small>négociable</small></p>
+            <a href="vehicule.html" class="btn btn-primary btn-block">Voir détails</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="why">
+    <div class="container">
+      <h2 class="section-title">Pourquoi acheter chez nous ?</h2>
+      <div class="why-grid">
+        <div class="why-item">
+          <span class="why-icon">📄</span>
+          <h3>Documents vérifiés</h3>
+          <p>Carte rose, facture et dédouanement contrôlés avant chaque vente.</p>
+        </div>
+        <div class="why-item">
+          <span class="why-icon">🔍</span>
+          <h3>Véhicules inspectés</h3>
+          <p>Chaque voiture est examinée mécaniquement avant mise en vente.</p>
+        </div>
+        <div class="why-item">
+          <span class="why-icon">🤝</span>
+          <h3>Prix négociables</h3>
+          <p>Tous nos prix sont ouverts à la négociation dans la limite du raisonnable.</p>
+        </div>
+        <div class="why-item">
+          <span class="why-icon">📱</span>
+          <h3>Contact direct</h3>
+          <p>Appelez ou écrivez sur WhatsApp, réponse rapide garantie.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>AutoKinshasa</h4>
+        <p>Vente de véhicules d'occasion vérifiés à Kinshasa, RDC.</p>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="index.html#vehicules">Véhicules</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="apropos.html">À propos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+243821829285">📞 +243 821 829 285</a></li>
+          <li><a href="https://wa.me/243821829285" target="_blank">💬 WhatsApp</a></li>
+          <li><a href="mailto:bentshiyoyo9@btn.cd">✉ bentshiyoyo9@btn.cd</a></li>
+          <li>📍 Kinshasa, Gombe</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 AutoKinshasa — Tous droits réservés.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
